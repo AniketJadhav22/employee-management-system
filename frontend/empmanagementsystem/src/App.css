@@ -1,0 +1,219 @@
+.App {
+  text-align: center;
+  
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#div1 {
+  background-color: lightpink;
+  margin: 100px;
+  padding: 50px;
+  border-radius: 50px;
+  
+ 
+}
+#div2 {
+  background-color: aqua;
+  margin: 50px;
+  padding: 20px;
+ 
+}
+
+.form-label{
+  color:rgb(0, 0, 0);
+  font-size: 15px;
+  border-radius: 15px;
+  font-size: large;
+  font-family:'Times New Roman', Times, serif;
+
+}
+
+.nav-item :hover{
+  background-color: red;
+  text-decoration: underline;
+  border-radius: 25px;
+
+}
+.container{
+  margin: 40px;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+/* Registration form styling */
+/* * {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background: #fff;
+  width: 30%;  
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  animation: fadeIn 0.6s ease;
+  margin-left: 50%;
+
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  font-size: 17px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102,126,234,0.5);
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+} */
+
+
+
+/* Responsive */
+/* @media (max-width: 480px) {
+  .auth-card {
+    width: 90%;
+    padding: 20px;
+  }
+} */
+
+/* ===== GLOBAL FIX (FOR ALL DASHBOARDS) ===== */
+/* ===============================
+   PERMANENT FIX FOR NAVBAR SHIFT
+================================ */
+html {
+  overflow-y: scroll; 
+  scrollbar-gutter: stable;
+
+  /* always reserve scrollbar space */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  overflow-x: hidden;
+}
+
+.navbar,
+.navbar > .container-fluid {
+  width: 100%;
+  padding-right: 1rem;
+  padding-left: 1rem;
+  box-sizing: border-box;
+}
+
+
+
+
+

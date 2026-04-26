@@ -1,0 +1,75 @@
+/* ===== PAGE BACKGROUND ===== */
+#getemp {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding-bottom: 40px;
+}
+
+/* ===== SEARCH SECTION ===== */
+.search-section {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.search-section input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-section button {
+  width: 100%;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* ===== EMPLOYEE CARD ===== */
+.emp-card {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.emp-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* ===== PROFILE IMAGE ===== */
+.emp-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* ===== CARD BODY ===== */
+.emp-card .card-body {
+  text-align: center;
+}
+
+.emp-card h5 {
+  font-weight: bold;
+  color: #333;
+}
+
+.emp-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===== BUTTONS ===== */
+.emp-card .btn {
+  margin-top: 10px;
+  width: 45%;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .emp-card img {
+    height: 180px;
+  }
+}
